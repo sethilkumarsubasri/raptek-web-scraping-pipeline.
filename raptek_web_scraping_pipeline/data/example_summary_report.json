@@ -1,0 +1,18 @@
+{
+  "note": "Illustrative fixture output for demonstrating the report format; not live scraped results.",
+  "total_books": 1,
+  "unique_titles": 1,
+  "in_stock_count": 1,
+  "out_or_unknown_stock_count": 0,
+  "average_price_gbp": 12.99,
+  "minimum_price_gbp": 12.99,
+  "maximum_price_gbp": 12.99,
+  "average_rating": 3.0,
+  "rating_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 0,
+    "5": 0
+  }
+}

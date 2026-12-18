@@ -1,0 +1,10 @@
+[
+  {
+    "title": "Sample Book (illustrative test record)",
+    "price_gbp": 12.99,
+    "rating": 3,
+    "availability": "In stock (5 available)",
+    "product_url": "https://books.toscrape.com/catalogue/sample-book_1/index.html",
+    "source_page": "https://books.toscrape.com/catalogue/page-1.html"
+  }
+]

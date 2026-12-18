@@ -1,0 +1,2 @@
+title,price_gbp,rating,availability,product_url,source_page
+Sample Book (illustrative test record),12.99,3,In stock (5 available),https://books.toscrape.com/catalogue/sample-book_1/index.html,https://books.toscrape.com/catalogue/page-1.html

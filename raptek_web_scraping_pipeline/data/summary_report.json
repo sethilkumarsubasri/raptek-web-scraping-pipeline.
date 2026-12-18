@@ -1,0 +1,18 @@
+{
+  "generated_at_utc": "2026-12-18T14:15:52.682303+00:00",
+  "total_books": 40,
+  "unique_titles": 40,
+  "in_stock_count": 40,
+  "out_or_unknown_stock_count": 0,
+  "average_price_gbp": 34.96,
+  "minimum_price_gbp": 12.84,
+  "maximum_price_gbp": 57.25,
+  "average_rating": 3.05,
+  "rating_counts": {
+    "1": 9,
+    "2": 6,
+    "3": 9,
+    "4": 6,
+    "5": 10
+  }
+}
